@@ -1,0 +1,5 @@
+streamlit
+google-cloud-aiplatform
+google-cloud-bigquery
+python-dotenv
+google-auth
